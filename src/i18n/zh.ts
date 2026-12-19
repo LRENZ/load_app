@@ -178,7 +178,7 @@ export const zh: Strings = {
   language: '语言',
   rate_us: '给我们评分',
   privacy: '隐私政策',
-  terms: '服务条款',
+  terms: '使用条款',
   notif_title: '实时汇率通知',
   notif_desc: '在通知栏显示最新的货币对和汇率。',
   notif_denied: '本应用的通知已被关闭。',

@@ -1,12 +1,12 @@
 # Publishing Repayly on Google Play
 
-Everything the Play Console asks for, prepared from what the app actually does (v1.2.1, `com.tools.loadapp`). Reviewed against the Play requirements in force on 2026-12-19 (section 7).
+Everything the Play Console asks for, prepared from what the app actually does (v1.2.2, `com.tools.loadapp`). Reviewed against the Play requirements in force on 2026-12-19 (section 7).
 
 ## 1. Files to upload
 
 | What | File |
 |---|---|
-| App Bundle (required for new apps) | `dist/repayly-1.2.1.aab` (also attached to the GitHub release v1.2.1), signed with your **upload key** |
+| App Bundle (required for new apps) | `dist/repayly-1.2.2.aab` (also attached to the GitHub release v1.2.2), signed with your **upload key** |
 | App icon 512 × 512 | `assets/brand/play-store-icon-512.png` |
 | Feature graphic 1024 × 500 | `assets/brand/feature-graphic-1024x500.png` |
 | Phone screenshots (1080 × 2160, 2:1, within Play's limit) | `assets/store/screenshots/*.png` |
@@ -24,7 +24,7 @@ Everything the Play Console asks for, prepared from what the app actually does (
 
 1. **Create app**: name `Repayly: EMI & Loan Calculator`, default language English (US), App, Free.
 2. **Play App Signing**: accept (recommended). Google keeps the app signing key; you upload with the upload key above.
-3. **Testing → Internal testing**: create a release and upload `repayly-1.2.1.aab`. Add yourself as a tester and install from the opt-in link on a real phone.
+3. **Testing → Internal testing**: create a release and upload `repayly-1.2.2.aab`. Add yourself as a tester and install from the opt-in link on a real phone.
 4. **After the first upload**, open **Setup → App signing** and copy the **App signing key SHA-1**. Then:
    - Firebase console → Project settings → your Android app → **Add fingerprint**: add both the app-signing SHA-1 and the upload SHA-1.
    - Google Cloud console → APIs & Services → Credentials → the Android API key: **restrict** it to Android apps, package `com.tools.loadapp`, with both SHA-1s.
@@ -75,7 +75,7 @@ Repayly is a calculator only. It does not lend money or arrange loans, and its r
 | Section | Answer |
 |---|---|
 | Privacy policy | URL above (same text as in the app) |
-| **Ads** | **No, the app does not contain ads** (v1.2.1 shows none; change this when you add an ad SDK) |
+| **Ads** | **No, the app does not contain ads** (v1.2.2 shows none; change this when you add an ad SDK) |
 | App access | All functionality is available without special access (no login) |
 | Content rating | Utility / calculator: no violence, sexual content, gambling or user interaction; expect *Everyone* / PEGI 3 |
 | Target audience | 18 and over (financial planning); not designed for children |
@@ -102,16 +102,18 @@ Repayly is a calculator only. It does not lend money or arrange loans, and its r
 
 ## 6. Pre-launch checklist (done in this repo)
 
-- [x] Signed with an upload key (not the debug key); versionCode 4, versionName 1.2.1
+- [x] Signed with an upload key (not the debug key); versionCode 5, versionName 1.2.2
+- [x] Firebase config with a valid API key (1.2.2; the 1.2.1 key had been deleted in Google Cloud)
 - [x] App Bundle for armeabi-v7a, arm64-v8a, x86_64; targetSdk 36; minSdk 24
 - [x] No ads, no ad placeholders, no mock or debug UI in the release build (the developer screen exists only in the mock test build)
 - [x] Real Privacy Policy and Terms in the app (6 languages) and online; no development placeholders
 - [x] Rate Us opens the Play listing (4–5 stars); 1–3 stars stay as private feedback
 - [x] Crashlytics mapping upload in the release build for readable crash reports
-- [ ] Back up `credentials/` (you)
-- [ ] Trademark check for "Repayly" (you; see BRANDING.md)
+- [ ] Back up `credentials/` to a second disk and off this PC (you; the command is in the 1.2.2 release notes)
+- [ ] **Name decision**: an app called "Repayly: EMI & GST Calculator" is already on Google Play (BRANDING.md, 2026-12-19). Trademark office searches still need a person
 - [ ] Add the SHA-1s to Firebase and restrict the API key (you, after the first upload)
-- [ ] Have fluent speakers review the 5 translated legal texts (`src/legal/texts.ts`)
+- [x] Translated legal texts reviewed against the English and corrected (1.2.2; machine-assisted, no meaning changes left)
+- [ ] Optional: a native-speaker lawyer sign-off for the five translations
 
 ## 7. Google Play requirements check (2026-12-19, v1.2.1)
 

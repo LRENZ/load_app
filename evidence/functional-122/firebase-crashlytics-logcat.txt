@@ -1,0 +1,42 @@
+--------- beginning of main
+I/FirebaseCrashlytics( 2193): Initializing Firebase Crashlytics 21.0.0 for com.tools.loadapp
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Crashlytics native component now available.
+D/FirebaseCrashlytics( 2193): AnalyticsConnector now available.
+D/FirebaseCrashlytics( 2193): Registered Firebase Analytics listener.
+D/FirebaseCrashlytics( 2193): Could not find resources: 0 0 0
+D/FirebaseCrashlytics( 2193): Mapping file ID is: fd5cbc045f344a549fa29e0d60b16c2b
+D/FirebaseCrashlytics( 2193): Checking for cached settings...
+D/FirebaseCrashlytics( 2193): Loaded cached settings: {"settings_version":3,"cache_duration":151971,"features":{"collect_logged_exceptions":true,"collect_reports":true,"collect_anrs":true,"collect_metric_kit":false,"collect_build_ids":true},"app":{"status":"activated","update_required":false,"report_upload_variant":2,"native_report_upload_variant":2},"fabric":{"org_id":"6af3e8bb72dd310b593548a8","bundle_id":"com.tools.loadapp"},"on_demand_upload_rate_per_minute":10,"on_demand_backoff_base":1.2,"on_demand_backoff_step_duration_seconds":60,"app_quality":{"sessions_enabled":true,"sampling_rate":1,"session_timeout_seconds":1800},"on_demand_thread_recording_suspension_enabled":true,"expires_at":1797833580510}
+D/FirebaseCrashlytics( 2193): Registering RemoteConfig Rollouts subscriber
+I/FirebaseCrashlytics( 2193): Registering with ProfilingManager; heap dump collection is disabled
+D/FirebaseCrashlytics( 2193): Opening a new session with ID 6B267841009A00010891D18F3482F924
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Updated Crashlytics Rollout State
+D/FirebaseCrashlytics( 2193): Successfully configured exception handler.
+D/FirebaseCrashlytics( 2193): Initializing Crashlytics blocked main for 76 ms
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Initializing native session: 6B267841009A00010891D18F3482F924
+D/FirebaseCrashlytics( 2193): No dynamic features found at /data/user/0/com.tools.loadapp/files/splitcompat/5/verified-splits
+D/FirebaseCrashlytics( 2193): App Quality Sessions session changed: SessionDetails(sessionId=1539de45650747d6a0bf75afb99fa165)
+D/FirebaseCrashlytics( 2193): Registered Firebase Analytics event receiver for breadcrumbs
+D/FirebaseCrashlytics( 2193): Read version control info from string resource
+I/FirebaseCrashlytics( 2193): Saved version control info
+D/FirebaseCrashlytics( 2193): No userId set for session 6B267760004C000179F3708F1673509B
+D/FirebaseCrashlytics( 2193): Collecting ProfilingManager info...
+D/FirebaseCrashlytics( 2193): No userId set for session 6B267760004C000179F3708F1673509B
+D/FirebaseCrashlytics( 2193): appQualitySessionId: 1539de45650747d6a0bf75afb99fa165
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Automatic data collection is enabled. Allowing upload.
+D/FirebaseCrashlytics( 2193): Sending cached crash reports...
+D/FirebaseCrashlytics( 2193): Sending report through Google DataTransport: 6B267760004C000179F3708F1673509B
+I/TRuntime.CctTransportBackend( 2193): Making request to: https://crashlyticsreports-pa.googleapis.com/v1/firelog/legacy/batchlog
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): Crashlytics automatic data collection ENABLED by API.
+D/FirebaseCrashlytics( 2193): App Quality Sessions session changed: SessionDetails(sessionId=e30a3e965f1f46ae821650562d63aad0)
+D/FirebaseCrashlytics( 2193): Crashlytics report successfully enqueued to DataTransport: 6B267760004C000179F3708F1673509B
+D/FirebaseCrashlytics( 2193): Deleted report file: /data/user/0/com.tools.loadapp/files/.crashlytics.v3/com.tools.loadapp/reports/6B267760004C000179F3708F1673509B
+I/TRuntime.CctTransportBackend( 2193): Making request to: https://crashlyticsreports-pa.googleapis.com/v1/firelog/legacy/batchlog
+I/TRuntime.CctTransportBackend( 2193): Status Code: 200
+I/TRuntime.CctTransportBackend( 2193): Status Code: 200

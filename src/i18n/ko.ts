@@ -178,7 +178,7 @@ export const ko: Strings = {
   language: '언어',
   rate_us: '평가하기',
   privacy: '개인정보 처리방침',
-  terms: '서비스 약관',
+  terms: '이용약관',
   notif_title: '실시간 환율 알림',
   notif_desc: '최신 통화쌍과 환율을 알림창에 표시합니다.',
   notif_denied: '이 앱의 알림이 차단되어 있습니다.',

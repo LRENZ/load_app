@@ -176,7 +176,7 @@ export const en = {
   language: 'Language',
   rate_us: 'Rate Us',
   privacy: 'Privacy Policy',
-  terms: 'Terms of Service',
+  terms: 'Terms of Use',
   notif_title: 'Live exchange notification',
   notif_desc: 'Show the latest currency pair and rate in the notification shade.',
   notif_denied: 'Notifications are blocked for this app.',

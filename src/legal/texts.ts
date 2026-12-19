@@ -96,7 +96,7 @@ La herramienta de tipos de cambio solicita los tipos a un servicio público (api
 Si permites las notificaciones, la app puede mostrar el último tipo de cambio en una notificación. Puedes desactivarlo en la app o en los ajustes de Android.
 
 5. Conservación
-Google Analytics conserva los datos a nivel de usuario durante el periodo configurado en el proyecto de Firebase (2 o 14 meses). Crashlytics conserva las trazas de los fallos durante 90 días.
+Google Analytics conserva los datos a nivel de usuario durante el periodo configurado en el proyecto de Firebase (2 o 14 meses). Crashlytics conserva las trazas de pila de los fallos durante 90 días.
 
 6. Menores
 La app no está dirigida a menores de 13 años y no recopila conscientemente información de ellos.
@@ -118,9 +118,9 @@ Fecha de entrada en vigor: 11 de noviembre de 2026
 
 3. Los tipos de cambio proceden de un servicio público de referencia, pueden tener retraso y son solo informativos.
 
-4. Sin garantía. La app se ofrece "tal cual". En la medida en que la ley lo permita, no somos responsables de las decisiones tomadas con sus resultados ni de las pérdidas derivadas de su uso.
+4. Sin garantía. La app se ofrece "tal cual". En la medida en que la ley lo permita, no somos responsables de las decisiones tomadas con sus resultados ni de las pérdidas derivadas del uso de la app.
 
-5. Uso. Puedes usar la app para fines personales. No hagas un uso indebido, no la descompiles ni la uses de forma ilícita.
+5. Uso. Puedes usar la app para fines personales. No hagas un uso indebido de ella, no le apliques ingeniería inversa ni la uses de forma ilícita.
 
 6. Los servicios de terceros, como Google Play y Firebase, tienen sus propias condiciones.
 
@@ -131,9 +131,9 @@ Fecha de entrada en vigor: 11 de noviembre de 2026
 
 const zh: Doc = {
   privacy: `Repayly 隐私政策
-生效日期：2026 年 11 月 11 日
+生效日期：2026年11月11日
 
-Repayly（"本应用"）是一款贷款和月供（EMI）计算器。本政策说明本应用如何处理信息。
+Repayly（以下简称“本应用”）是一款贷款和月供（EMI）计算器。本政策说明本应用会处理哪些信息。
 
 1. 只保存在你设备上的信息
 • 你输入的金额、利率、期限和日期，计算结果及计算历史。
@@ -146,14 +146,14 @@ Repayly（"本应用"）是一款贷款和月供（EMI）计算器。本政策�
 • Firebase Crashlytics：崩溃报告和诊断信息（设备型号、Android 版本、崩溃时的应用状态），用于修复问题。
 • Firebase Cloud Messaging：让应用能够接收通知的设备令牌。
 • Firebase Remote Config：应用下载配置；Firebase 会收到应用实例标识符以便下发配置。
-• Google Play 安装引荐来源：从 Google Play 安装时，应用会读取安装引荐信息（例如安装是否来自广告活动），只记录"自然"或"付费"类别以及活动来源。
+• Google Play 安装引荐来源：从 Google Play 安装时，应用会读取安装引荐信息（例如安装是否来自广告活动），只记录“自然”或“付费”类别以及活动来源。
 本应用不收集 Android 广告 ID。这些信息用于保证应用正常运行、修复崩溃和了解功能使用情况，不会出售。Google 按其自身条款处理这些信息：firebase.google.com/support/privacy 和 policies.google.com/privacy。
 
 3. 汇率
 汇率工具会向公共服务（api.frankfurter.dev）请求汇率。请求中只包含两个货币代码；和任何网络请求一样，该服务可以看到你的 IP 地址。
 
 4. 通知
-如果你允许通知，本应用可以在通知中显示最新汇率。你可以在应用内或 Android 设置中关闭。
+如果你允许通知，本应用可以在通知中显示最新汇率。你可以在应用内或 Android 设置中关闭此功能。
 
 5. 保留期限
 Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月或 14 个月）。Crashlytics 保留崩溃堆栈信息 90 天。
@@ -170,7 +170,7 @@ Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月
 9. 联系方式
 请使用 Repayly 在 Google Play 页面上显示的开发者联系邮箱。`,
   terms: `Repayly 使用条款
-生效日期：2026 年 11 月 11 日
+生效日期：2026年11月11日
 
 1. 仅供估算。Repayly 是一款计算器，其结果仅为用于规划的估算，不构成财务、法律或税务建议，也不是任何信贷的要约、报价或批准。Repayly 不放贷，也不撮合贷款。
 
@@ -178,9 +178,9 @@ Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月
 
 3. 汇率来自公共参考服务，可能有延迟，仅供参考。
 
-4. 不作保证。本应用按"现状"提供。在法律允许的范围内，我们不对依据计算结果作出的决定或因使用本应用产生的损失负责。
+4. 不作保证。本应用按“现状”提供。在法律允许的范围内，我们不对依据计算结果作出的决定或因使用本应用产生的损失负责。
 
-5. 使用。你可以出于个人目的使用本应用。请勿滥用、反向工程或以违法方式使用本应用。
+5. 使用。你可以出于个人目的使用本应用。请勿滥用本应用、对其进行反向工程或以违法方式使用本应用。
 
 6. Google Play、Firebase 等第三方服务有其各自的条款。
 
@@ -191,18 +191,18 @@ Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月
 
 const ja: Doc = {
   privacy: `Repayly プライバシーポリシー
-施行日：2026 年 11 月 11 日
+施行日：2026年11月11日
 
 Repayly（「本アプリ」）はローンと毎月返済額（EMI）の計算アプリです。本ポリシーでは、本アプリが扱う情報について説明します。
 
 1. 端末内にのみ保存される情報
 • 入力した金額・金利・期間・日付、計算結果、計算履歴。
 • 言語・通貨・通知の設定、アプリ内で付けた評価。
-これらの情報は端末内にのみ保存され、当方に送信されることはありません。アプリのデータを消去するか、アンインストールすると削除できます。Android のバックアップを有効にしている場合、Android がご自身の端末バックアップに含めることがあります。
+これらの情報は端末内にのみ保存され、当方に送信されることはありません。アプリのデータを消去するか、アンインストールすると削除できます。Android のバックアップを有効にしている場合、Android がこれらの情報をご自身の端末バックアップに含めることがあります。
 
 2. 自動的に収集される情報
 本アプリは Google が提供する Firebase サービスを利用しています。
-• Google Analytics for Firebase：アプリの利用状況（表示した画面、計算が成功したかどうか、選択したローンの種類と通貨など）と、端末・アプリの情報（端末モデル、Android のバージョン、アプリのバージョン、言語、アプリインスタンス ID、IP アドレスから Google が推定するおおよその地域（国・地域））。入力した金額・金利・期間が送信されることはありません。
+• Google Analytics for Firebase：アプリの利用状況（表示した画面、計算が成功したかどうか、選択したローンの種類と通貨など）と、端末・アプリの情報（端末モデル、Android のバージョン、アプリのバージョン、言語、アプリインスタンス ID、IP アドレスから Google が推定するおおよその位置（国または地域））。入力した金額・金利・期間が送信されることはありません。
 • Firebase Crashlytics：不具合を修正するためのクラッシュレポートと診断情報（端末モデル、Android のバージョン、クラッシュ時のアプリの状態）。
 • Firebase Cloud Messaging：通知を受け取るための端末トークン。
 • Firebase Remote Config：本アプリは設定をダウンロードします。配信のため Firebase はアプリインスタンス ID を受け取ります。
@@ -230,15 +230,15 @@ Google Analytics は Firebase プロジェクトの設定期間（2 か月また
 9. お問い合わせ
 Google Play の Repayly のページに表示されているデベロッパーの連絡先メールアドレスをご利用ください。`,
   terms: `Repayly 利用規約
-施行日：2026 年 11 月 11 日
+施行日：2026年11月11日
 
-1. 試算のみ。Repayly は計算アプリです。結果は計画のための試算であり、金融・法律・税務上の助言ではなく、融資の申込み・見積り・承認でもありません。Repayly は融資や融資の仲介を行いません。
+1. 試算のみ。Repayly は計算アプリです。結果は計画のための試算であり、金融・法律・税務上の助言ではなく、融資の申出・見積り・承認でもありません。Repayly は融資や融資の仲介を行いません。
 
 2. 金融機関にご確認ください。実際の返済額は、手数料、保険、端数処理、支払日、金融機関の計算方法により異なる場合があります。判断の前に金融機関に金額をご確認ください。
 
-3. 為替レートは公開の参考サービスから取得したもので、遅延することがあり、参考情報です。
+3. 為替レートは公開の参考サービスから取得したもので、遅延する場合があり、情報提供のみを目的としたものです。
 
-4. 無保証。本アプリは「現状のまま」提供されます。法律で認められる範囲で、計算結果に基づく判断や本アプリの利用により生じた損失について責任を負いません。
+4. 無保証。本アプリは「現状のまま」提供されます。法律で認められる範囲で、計算結果に基づいて行われた判断、または本アプリの利用により生じた損失について、当方は責任を負いません。
 
 5. 利用。本アプリは個人的な目的で利用できます。不正な利用、リバースエンジニアリング、違法な利用はしないでください。
 
@@ -253,12 +253,12 @@ const ko: Doc = {
   privacy: `Repayly 개인정보처리방침
 시행일: 2026년 11월 11일
 
-Repayly("앱")는 대출 및 월 상환액(EMI) 계산기입니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
+Repayly(이하 "앱")는 대출 및 월 상환액(EMI) 계산기입니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
 
 1. 기기에만 저장되는 정보
 • 입력한 금액, 금리, 기간, 날짜와 계산 결과 및 계산 기록.
 • 언어, 통화, 알림 설정과 앱에서 남긴 평점.
-이 정보는 기기에만 저장되며 저희에게 전송되지 않습니다. 앱 데이터를 지우거나 앱을 삭제하면 지워집니다. Android 백업을 켠 경우 Android가 사용자 본인의 기기 백업에 포함할 수 있습니다.
+이 정보는 기기에만 저장되며 저희에게 전송되지 않습니다. 앱 데이터를 지우거나 앱을 삭제하면 지워집니다. Android 백업을 켠 경우 Android가 이 정보를 사용자 본인의 기기 백업에 포함할 수 있습니다.
 
 2. 자동으로 수집되는 정보
 앱은 Google이 제공하는 Firebase 서비스를 사용합니다.
@@ -294,13 +294,13 @@ Google Play의 Repayly 페이지에 표시된 개발자 연락처 이메일을 �
 
 1. 추정치일 뿐입니다. Repayly는 계산기입니다. 결과는 계획을 위한 추정치이며 금융·법률·세무 조언이 아니고, 대출의 제안·견적·승인도 아닙니다. Repayly는 돈을 빌려주거나 대출을 중개하지 않습니다.
 
-2. 대출 기관에 확인하세요. 실제 상환액은 수수료, 보험, 반올림, 납부일, 대출 기관의 계산 방식에 따라 달라질 수 있습니다. 결정하기 전에 대출 기관에 금액을 확인하세요.
+2. 대출 기관에 확인하시기 바랍니다. 실제 상환액은 수수료, 보험, 반올림, 납부일, 대출 기관의 계산 방식에 따라 달라질 수 있습니다. 결정하기 전에 대출 기관에 금액을 확인하시기 바랍니다.
 
 3. 환율은 공개 참고 서비스에서 가져오며 지연될 수 있고 참고용입니다.
 
 4. 보증 없음. 앱은 "있는 그대로" 제공됩니다. 법이 허용하는 범위에서 결과를 이용한 결정이나 앱 사용으로 인한 손실에 대해 책임지지 않습니다.
 
-5. 이용. 앱은 개인적인 목적으로 사용할 수 있습니다. 앱을 오용하거나 리버스 엔지니어링하거나 불법적으로 사용하지 마세요.
+5. 이용. 앱은 개인적인 목적으로 사용할 수 있습니다. 앱을 오용하거나 리버스 엔지니어링하거나 불법적으로 사용해서는 안 됩니다.
 
 6. Google Play, Firebase 등 제3자 서비스에는 각자의 약관이 적용됩니다.
 
@@ -336,16 +336,16 @@ A ferramenta de câmbio solicita cotações a um serviço público (api.frankfur
 Se você permitir notificações, o app pode mostrar a cotação mais recente em uma notificação. Você pode desativar isso no app ou nas configurações do Android.
 
 5. Retenção
-O Google Analytics mantém os dados no nível do usuário pelo período definido no projeto do Firebase (2 ou 14 meses). O Crashlytics mantém os rastros de falhas por 90 dias.
+O Google Analytics mantém os dados no nível do usuário pelo período definido no projeto do Firebase (2 ou 14 meses). O Crashlytics mantém os rastreamentos de pilha (stack traces) das falhas por 90 dias.
 
 6. Crianças
-O app não é direcionado a menores de 13 anos e não coleta intencionalmente informações deles.
+O app não é direcionado a menores de 13 anos e não coleta conscientemente informações delas.
 
 7. Suas escolhas
 Desinstalar o app interrompe toda a coleta. Você pode desativar as notificações a qualquer momento. Para tirar dúvidas ou pedir a exclusão dos dados ligados ao seu identificador de instância do app, fale conosco pelo e-mail do desenvolvedor exibido na página do Repayly no Google Play.
 
 8. Alterações
-Esta política pode ser atualizada. A versão atual está sempre disponível no app (Configurações → Política de Privacidade).
+Esta política pode ser atualizada. A versão atual está sempre disponível no app (Configurações → Política de privacidade).
 
 9. Contato
 Use o e-mail de contato do desenvolvedor exibido na página do Repayly no Google Play.`,
@@ -354,7 +354,7 @@ Data de vigência: 11 de novembro de 2026
 
 1. Apenas estimativas. O Repayly é uma calculadora. Seus resultados são estimativas para planejamento. Não são aconselhamento financeiro, jurídico ou tributário, nem uma oferta, cotação ou aprovação de crédito. O Repayly não empresta dinheiro nem intermedeia empréstimos.
 
-2. Confirme com o credor. Os pagamentos reais podem variar por taxas, seguros, arredondamentos, datas de pagamento e pelo método do credor. Confirme os valores com o credor antes de decidir.
+2. Confirme com o credor. Os pagamentos reais podem variar devido a tarifas, seguros, arredondamentos, datas de pagamento e pelo método do credor. Confirme os valores com o credor antes de decidir.
 
 3. As cotações de câmbio vêm de um serviço público de referência, podem ter atraso e são apenas informativas.
 

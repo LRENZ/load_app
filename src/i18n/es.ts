@@ -178,7 +178,7 @@ export const es: Strings = {
   language: 'Idioma',
   rate_us: 'Valóranos',
   privacy: 'Política de privacidad',
-  terms: 'Términos del servicio',
+  terms: 'Condiciones de uso',
   notif_title: 'Notificación de tipo de cambio',
   notif_desc: 'Muestra el último par de divisas y su tipo en el panel de notificaciones.',
   notif_denied: 'Las notificaciones están bloqueadas para esta app.',

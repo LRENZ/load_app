@@ -6,6 +6,8 @@
 
 - It says what the app is for: repaying a loan. The "-ly" ending makes it a short, ownable word instead of a generic description like "Loan Calc" or "EMI Calculator".
 - It works in every app language. The brand is not translated; descriptions are.
+- **2026-12-19: name clash.** Google Play now lists **"Repayly: EMI & GST Calculator"** by MY FUTURECODE IT SOLUTION PRIVATE LIMITED (`com.myfuturecode.repayly`, 1+ downloads, ads + in-app purchases): the same name in the same category (an EMI calculator). It was not there on 2026-11-11. Publishing a second "Repayly" EMI calculator risks user confusion, a Play impersonation / misleading-metadata review, and a dispute if the other developer files a trademark. **Recommendation: rename before the first submission** (only the display name changes; the package `com.tools.loadapp` can stay).
+- Other 2026-12-19 checks: repayly.com redirects to a domain-sale page (brandsly.com). The trademark databases (USPTO, WIPO Global Brand Database, TMview, IP India) are JavaScript apps that could not be searched automatically: a person must search them. The alternatives below were checked on Google Play the same day: **Payoffly** is taken ("Payoffly: Debt Payoff Planner"), **Loanwise / LoanWise** is used by about ten EMI apps, **Amortly** showed no app with that name.
 - On 2026-11-11 a Google Play search for "Repayly" returned no app with that name. The closest were "REPAYit" (REPAY, a US payments company) and "Paymently".
 - A store search is **not** a trademark clearance. Before publishing, search the trademark offices for your markets (USPTO, EUIPO, WIPO Global Brand Database), and check the domain and social handles.
 

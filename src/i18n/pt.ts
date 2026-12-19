@@ -178,7 +178,7 @@ export const pt: Strings = {
   language: 'Idioma',
   rate_us: 'Avalie-nos',
   privacy: 'Política de privacidade',
-  terms: 'Termos de serviço',
+  terms: 'Termos de uso',
   notif_title: 'Notificação de câmbio',
   notif_desc: 'Mostra o último par de moedas e a cotação na aba de notificações.',
   notif_denied: 'As notificações deste app estão bloqueadas.',

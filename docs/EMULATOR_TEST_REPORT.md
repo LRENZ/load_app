@@ -1,4 +1,20 @@
-# Emulator test report: Repayly 1.2.1 (Google Play submission)
+# Emulator test report: Repayly 1.2.2 (Google Play submission)
+
+## 1.2.2 summary (2026-12-19)
+
+| Check | Result |
+|---|---|
+| Unit tests (`npm test`) | **57/57** |
+| Functional, full run on `dist/repayly-1.2.2.apk` (upload-key signed) | **48/48** (`evidence/functional-122`), including FB02 Remote Config fetch and FB03 FCM token, which failed in 1.2.1 |
+| App crashes / JS errors / ANRs in the device log | 0 / 0 / 0 |
+| New Firebase API key | Accepted by Firebase Installations (direct check with the upload-key SHA-1 and without), and present in the bundle's resources; the old key is gone |
+| Signature, manifest, 16 KB | Upload key `A4:8E:…:F1:F9`; versionCode 5, versionName 1.2.2, targetSdk 36; no banned permissions; 28/28 libraries 16 KB aligned per 64-bit ABI; `zipalign -c -P 16` OK |
+
+Not checked: tablet layout, a real phone, a real Play install.
+
+---
+
+# Earlier: Repayly 1.2.1
 
 ## 1.2.1 summary (2026-12-19)
 
