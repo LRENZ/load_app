@@ -1,4 +1,23 @@
-# Emulator test report: Repayly 1.2.0 (production)
+# Emulator test report: Repayly 1.2.1 (Google Play submission)
+
+## 1.2.1 summary (2026-12-19)
+
+| Check | Result |
+|---|---|
+| Unit tests (`npm test`) | **57/57** |
+| Functional, full run on `dist/repayly-1.2.1.apk` (upload-key signed, installed as an update over 1.2.0) | **46/48** (`evidence/functional-121`) |
+| FB02 Remote Config fetch, FB03 FCM token | **Fail, also on re-run.** Not an app bug: Firebase Installations answers `400 API_KEY_INVALID` ("API Key not found") for the API key in `google-services.json`. The key has been deleted or regenerated in Google Cloud project `natural-potion-332914` since 11-11, when both passed. Crashlytics (FB05) still works. **Fix: download a fresh `google-services.json` from the Firebase console and rebuild.** |
+| Every other scenario (calculators, history, languages incl. device language, legal pages, Rate Us, notifications, config changes, Back) | Pass |
+| App crashes / JS errors / ANRs | 0 |
+| Signature | `CN=Repayly Upload Key`, SHA-1 `A4:8E:…:F1:F9` (AAB: keytool / jarsigner verified; APK installed as an update over the upload-key-signed 1.2.0) |
+| Manifest (aapt2) | versionCode 4, versionName 1.2.1, targetSdk 36; no READ/WRITE_EXTERNAL_STORAGE, no AD_ID / AdServices |
+| 16 KB page size | arm64-v8a and x86_64: 28/28 libraries with 16 KB LOAD alignment (llvm-readelf); APK passes `zipalign -c -P 16` |
+
+Not checked in 1.2.1: a tablet / large-screen layout (Android 16 ignores the portrait lock on screens ≥ 600 dp for apps targeting API 36), a real phone, a real Play install.
+
+---
+
+# Earlier: Repayly 1.2.0 (production)
 
 All results come from scripted runs on the local Android Studio emulator (`scripts/emu/*.mjs`, adb + uiautomator). Screenshots are in `evidence/*/screens/`; raw results in `evidence/*/results.jsonl` and `summary.json`.
 

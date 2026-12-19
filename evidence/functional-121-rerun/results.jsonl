@@ -1,0 +1,2 @@
+{"id":"FB02","title":"Remote Config fetch succeeds; ad policy stays on the NoOp placeholder","status":"fail","ms":74142,"error":"diag-rc-fetch: undefined","shot":"evidence\\functional-121-rerun\\screens\\FAIL-FB02.png"}
+{"id":"FB03","title":"FCM registration token obtained","status":"fail","ms":70616,"error":"diag-fcm-status: undefined","shot":"evidence\\functional-121-rerun\\screens\\FAIL-FB03.png"}

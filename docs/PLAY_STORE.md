@@ -1,12 +1,12 @@
 # Publishing Repayly on Google Play
 
-Everything the Play Console asks for, prepared from what the app actually does (v1.2.0, `com.tools.loadapp`).
+Everything the Play Console asks for, prepared from what the app actually does (v1.2.1, `com.tools.loadapp`). Reviewed against the Play requirements in force on 2026-12-19 (section 7).
 
 ## 1. Files to upload
 
 | What | File |
 |---|---|
-| App Bundle (required for new apps) | `dist/repayly-1.2.0.aab`, signed with your **upload key** |
+| App Bundle (required for new apps) | `dist/repayly-1.2.1.aab` (also attached to the GitHub release v1.2.1), signed with your **upload key** |
 | App icon 512 × 512 | `assets/brand/play-store-icon-512.png` |
 | Feature graphic 1024 × 500 | `assets/brand/feature-graphic-1024x500.png` |
 | Phone screenshots (1080 × 2160, 2:1, within Play's limit) | `assets/store/screenshots/*.png` |
@@ -24,12 +24,12 @@ Everything the Play Console asks for, prepared from what the app actually does (
 
 1. **Create app**: name `Repayly: EMI & Loan Calculator`, default language English (US), App, Free.
 2. **Play App Signing**: accept (recommended). Google keeps the app signing key; you upload with the upload key above.
-3. **Testing → Internal testing**: create a release and upload `repayly-1.2.0.aab`. Add yourself as a tester and install from the opt-in link on a real phone.
+3. **Testing → Internal testing**: create a release and upload `repayly-1.2.1.aab`. Add yourself as a tester and install from the opt-in link on a real phone.
 4. **After the first upload**, open **Setup → App signing** and copy the **App signing key SHA-1**. Then:
    - Firebase console → Project settings → your Android app → **Add fingerprint**: add both the app-signing SHA-1 and the upload SHA-1.
    - Google Cloud console → APIs & Services → Credentials → the Android API key: **restrict** it to Android apps, package `com.tools.loadapp`, with both SHA-1s.
 5. Fill in **App content** (section 5), **Store listing** (section 4) and pricing.
-6. Promote internal → closed or open testing → production. New personal developer accounts must first run a closed test with at least 12 testers for 14 days before production access.
+6. Promote internal → closed testing → production. **New personal developer accounts** (created after 2023-11-13) must run a closed test with **at least 12 testers opted in continuously for 14 days** before they can apply for production access; Google then reviews the application, usually within 7 days. Organisation accounts skip this.
 
 ## 4. Store listing
 
@@ -75,13 +75,13 @@ Repayly is a calculator only. It does not lend money or arrange loans, and its r
 | Section | Answer |
 |---|---|
 | Privacy policy | URL above (same text as in the app) |
-| **Ads** | **No, the app does not contain ads** (v1.2.0 shows none; change this when you add an ad SDK) |
+| **Ads** | **No, the app does not contain ads** (v1.2.1 shows none; change this when you add an ad SDK) |
 | App access | All functionality is available without special access (no login) |
 | Content rating | Utility / calculator: no violence, sexual content, gambling or user interaction; expect *Everyone* / PEGI 3 |
 | Target audience | 18 and over (financial planning); not designed for children |
 | News app | No |
 | Government app | No |
-| **Financial features** | The app calculates loan payments only. It does **not** provide, facilitate or advertise loans, and has no banking, payments, trading or crypto. Choose the option that matches this, for example "none of these" if offered |
+| **Financial features** (every app must complete it) | Select **"My app doesn't provide any financial features"**. Repayly only calculates payments: it does not lend, facilitate or advertise loans, and has no banking, payments, trading or crypto. Google's Financial Services policy still treats loan calculators as "accessory loan apps", which may not use sensitive permissions; 1.2.1 has none (section 7) |
 | Health | None |
 | Advertising ID | **No, the app does not use the advertising ID.** Collection is off in `firebase.json`, and since 1.2.0 the `AD_ID` and AdServices permissions that the Firebase SDK would add are **removed** from the manifest (`android.blockedPermissions`), so this answer matches the bundle. Play blocks a release that declares "No" while the manifest still has `AD_ID`. When you add AdMob, remove that block and answer Yes |
 
@@ -102,7 +102,7 @@ Repayly is a calculator only. It does not lend money or arrange loans, and its r
 
 ## 6. Pre-launch checklist (done in this repo)
 
-- [x] Signed with an upload key (not the debug key); versionCode 3, versionName 1.2.0
+- [x] Signed with an upload key (not the debug key); versionCode 4, versionName 1.2.1
 - [x] App Bundle for armeabi-v7a, arm64-v8a, x86_64; targetSdk 36; minSdk 24
 - [x] No ads, no ad placeholders, no mock or debug UI in the release build (the developer screen exists only in the mock test build)
 - [x] Real Privacy Policy and Terms in the app (6 languages) and online; no development placeholders
@@ -112,3 +112,22 @@ Repayly is a calculator only. It does not lend money or arrange loans, and its r
 - [ ] Trademark check for "Repayly" (you; see BRANDING.md)
 - [ ] Add the SHA-1s to Firebase and restrict the API key (you, after the first upload)
 - [ ] Have fluent speakers review the 5 translated legal texts (`src/legal/texts.ts`)
+
+## 7. Google Play requirements check (2026-12-19, v1.2.1)
+
+| Requirement | Status |
+|---|---|
+| Target API level: new apps must target **Android 16 (API 36)** since 2026-08-31 | targetSdk 36, compileSdk 37 |
+| **16 KB memory pages** for apps with native code that target API 35+ (Play blocks non-compliant updates from 2027-02-01) | All 28 native libraries per 64-bit ABI have 16 KB-aligned LOAD segments (llvm-readelf); APK passes `zipalign -c -P 16` |
+| App Bundle (.aab) for new apps, Play App Signing | Signed bundle, upload key |
+| Financial Services policy: loan calculators may not request READ/WRITE_EXTERNAL_STORAGE, READ_MEDIA_IMAGES/VIDEO, READ_CONTACTS, ACCESS_FINE_LOCATION, READ_PHONE_NUMBERS, QUERY_ALL_PACKAGES | **Fixed in 1.2.1**: 1.2.0 still declared READ/WRITE_EXTERNAL_STORAGE (maxSdk 32, added by the expo-file-system library). They are now removed (`android.blockedPermissions`); none of the others is present |
+| Financial features declaration (all apps) | Section 5 answer |
+| Privacy policy linked in the listing **and** inside the app | Settings → Privacy Policy (6 languages); public URL in section 4 |
+| Data safety form, including data collected by SDKs (Firebase) | Section 5 table |
+| Account deletion | Not applicable: the app has no accounts |
+| Advertising ID declaration consistent with the manifest | AD_ID and AdServices permissions removed; answer No |
+| Exported components declare `android:exported`; no cleartext traffic; not debuggable | Checked with aapt2 |
+| Store listing assets (icon 512, feature graphic 1024 × 500, 2–8 screenshots with ≤ 2:1 ratio) | `assets/brand`, `assets/store/screenshots` |
+| Testing requirement for new personal accounts (12 testers × 14 days) | Your step: section 3 |
+
+Remaining permissions in 1.2.1, all normal (no runtime prompt except notifications): INTERNET, ACCESS_NETWORK_STATE, POST_NOTIFICATIONS, VIBRATE, WAKE_LOCK, RECEIVE_BOOT_COMPLETED, C2DM RECEIVE (Firebase Cloud Messaging), the Play install-referrer binding, and launcher badge permissions added by expo-notifications.
