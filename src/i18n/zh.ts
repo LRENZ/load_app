@@ -1,7 +1,7 @@
 import type { Strings } from './en.ts';
 
 export const zh: Strings = {
-  app_name: 'Repayly',
+  app_name: 'Emiva',
   cancel: '取消',
   confirm: '确认',
   ok: '确定',
@@ -21,7 +21,7 @@ export const zh: Strings = {
   tab_tools: '工具',
   tab_settings: '设置',
 
-  home_title: 'Repayly',
+  home_title: 'Emiva',
   home_subtitle: '计算 · 规划 · 还款',
   loan_personal: '个人贷款',
   loan_business: '商业贷款',
@@ -197,7 +197,7 @@ export const zh: Strings = {
   rate_msg_after: '，我们会继续改进！',
   rate_star_cd: '评 {n} 星（满分 5 星）',
   rate_thanks_store: '感谢你的 {n} 星评价！正在打开 Google Play，方便你发表评价。',
-  rate_thanks_local: '感谢你的反馈！我们会用它来改进 Repayly。',
+  rate_thanks_local: '感谢你的反馈！我们会用它来改进 Emiva。',
 
   legal_loading: '加载中…',
   legal_error: '无法加载此页面。',

@@ -1,7 +1,7 @@
 import type { Strings } from './en.ts';
 
 export const ja: Strings = {
-  app_name: 'Repayly',
+  app_name: 'Emiva',
   cancel: 'キャンセル',
   confirm: '確定',
   ok: 'OK',
@@ -21,7 +21,7 @@ export const ja: Strings = {
   tab_tools: 'ツール',
   tab_settings: '設定',
 
-  home_title: 'Repayly',
+  home_title: 'Emiva',
   home_subtitle: '計算・計画・返済',
   loan_personal: '個人ローン',
   loan_business: 'ビジネスローン',
@@ -197,7 +197,7 @@ export const ja: Strings = {
   rate_msg_after: 'で応援してください。さらに改善していきます！',
   rate_star_cd: '5 段階中 {n} で評価',
   rate_thanks_store: '星 {n} つの評価をありがとうございます！レビューを投稿できるよう Google Play を開きます。',
-  rate_thanks_local: 'ご意見ありがとうございます！Repayly の改善に役立てます。',
+  rate_thanks_local: 'ご意見ありがとうございます！Emiva の改善に役立てます。',
 
   legal_loading: '読み込み中…',
   legal_error: 'このページを読み込めませんでした。',

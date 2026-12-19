@@ -1,8 +1,8 @@
-# Repayly Terms of Use
+# Emiva Terms of Use
 
-Effective date: 11 November 2026
+Effective date: 19 December 2026
 
-1. Estimates only. Repayly is a calculator. Its results are estimates for planning. They are not financial, legal or tax advice, and they are not an offer, quote or approval of credit. Repayly does not lend money or arrange loans.
+1. Estimates only. Emiva is a calculator. Its results are estimates for planning. They are not financial, legal or tax advice, and they are not an offer, quote or approval of credit. Emiva does not lend money or arrange loans.
 
 2. Check with your lender. Real payments can differ because of fees, insurance, rounding, payment dates and the lender's own method. Confirm figures with your lender before you decide.
 
@@ -16,7 +16,7 @@ Effective date: 11 November 2026
 
 7. These terms may be updated. Continuing to use the app means you accept the updated terms.
 
-8. Contact: the developer email shown on Repayly's Google Play page.
+8. Contact: the developer email shown on Emiva's Google Play page.
 
 ---
 *Generated from `src/legal/texts.ts` (the text shown in the app). Translations: es, zh-Hans, ja, ko, pt-BR in the same file.*

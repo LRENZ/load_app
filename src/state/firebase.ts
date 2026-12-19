@@ -264,7 +264,7 @@ export function setTrafficCohort(a: AttributionInfo, fresh: boolean) {
 /** Debug-only: send one labelled non-fatal so Crashlytics delivery can be checked in the console. */
 export function sendTestNonFatal(): boolean {
   if (!collectionEnabled) return false;
-  new FirebaseCrashReporter().record(new Error('Repayly Crashlytics test (non-fatal, safe to ignore)'), 'debug.test');
+  new FirebaseCrashReporter().record(new Error('Emiva Crashlytics test (non-fatal, safe to ignore)'), 'debug.test');
   return true;
 }
 

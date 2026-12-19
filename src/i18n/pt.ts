@@ -1,7 +1,7 @@
 import type { Strings } from './en.ts';
 
 export const pt: Strings = {
-  app_name: 'Repayly',
+  app_name: 'Emiva',
   cancel: 'Cancelar',
   confirm: 'Confirmar',
   ok: 'OK',
@@ -21,7 +21,7 @@ export const pt: Strings = {
   tab_tools: 'Ferramentas',
   tab_settings: 'Configurações',
 
-  home_title: 'Repayly',
+  home_title: 'Emiva',
   home_subtitle: 'Calcule. Planeje. Pague.',
   loan_personal: 'Empréstimo pessoal',
   loan_business: 'Empréstimo empresarial',
@@ -197,7 +197,7 @@ export const pt: Strings = {
   rate_msg_after: ' para continuarmos melhorando!',
   rate_star_cd: 'Avaliar com {n} de 5 estrelas',
   rate_thanks_store: 'Obrigado pelas {n} estrelas! Abrindo o Google Play para você deixar sua avaliação.',
-  rate_thanks_local: 'Obrigado pelo feedback! Vamos usá-lo para melhorar o Repayly.',
+  rate_thanks_local: 'Obrigado pelo feedback! Vamos usá-lo para melhorar o Emiva.',
 
   legal_loading: 'Carregando…',
   legal_error: 'Não foi possível carregar esta página.',

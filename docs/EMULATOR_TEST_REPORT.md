@@ -1,4 +1,20 @@
-# Emulator test report: Repayly 1.2.2 (Google Play submission)
+# Emulator test report: Emiva 1.3.0 (renamed from Repayly, Google Play submission)
+
+## 1.3.0 summary (2026-12-19)
+
+| Check | Result |
+|---|---|
+| Unit tests (`npm test`) | **57/57** |
+| Functional on `dist/emiva-1.3.0.apk` (upload-key signed) | **48/48**, over three runs because the emulator crashed partway through one: `evidence/functional-130` (24 passed before adb lost the emulator; every later scenario then failed with "device not found"), `evidence/functional-130-rerun` (the 28 cut off, re-run after a restart: 26 passed), `evidence/functional-130-c02-c05` (C02 and C05 with their preceding scenario: 3/3). C02 / C05 fail only when VAL01 is skipped, because they continue from VAL01's open form. |
+| New name | Launcher label `Emiva` (aapt2), home title, legal headings ("Emiva Privacy Policy", "Emiva Terms of Use"), Rate Us message; the string "Repayly" appears nowhere in the bundle's resources or JavaScript |
+| App crashes / ANRs in the device log | 0 / 0 |
+| Signature, manifest, 16 KB | Same upload key (SHA-1 `A4:8E:…:F1:F9`), so 1.3.0 installs as an update over 1.2.x; versionCode 6, versionName 1.3.0, targetSdk 36; no banned permissions; 28/28 libraries 16 KB aligned per 64-bit ABI; `zipalign -c -P 16` OK |
+
+An earlier attempt timed out on every scenario while the emulator's UI automation was stuck; the same scenarios passed straight after (no app crash in the log). Not checked: tablet layout, a real phone, a real Play install.
+
+---
+
+# Earlier: Repayly 1.2.2
 
 ## 1.2.2 summary (2026-12-19)
 

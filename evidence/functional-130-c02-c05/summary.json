@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-12-19T13:54:37.551Z",
+  "ms": 212336,
+  "results": [
+    {
+      "id": "VAL01",
+      "title": "validation messages (empty, zero, term range)",
+      "status": "pass",
+      "ms": 108920
+    },
+    {
+      "id": "C02",
+      "title": "zero rate + month-end via text date 01/31/2026",
+      "status": "pass",
+      "ms": 54491
+    },
+    {
+      "id": "C05",
+      "title": "1000 @ 12% 1 month from 2026-01-31 → 1010.00, 2026-02-28",
+      "status": "pass",
+      "ms": 48919
+    }
+  ]
+}

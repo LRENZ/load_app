@@ -117,7 +117,7 @@ export default function Settings() {
       )}
       {/* Long-press the version for Firebase diagnostics (FCM token, test crash report) in any build. */}
       <Pressable testID="settings-version" onLongPress={() => router.push('/diagnostics' as never)} delayLongPress={800} style={{ alignItems: 'center', paddingVertical: 12 }}>
-        <Text style={{ color: C.sub, fontSize: 13 }}>Repayly {Constants.expoConfig?.version ?? ''}</Text>
+        <Text style={{ color: C.sub, fontSize: 13 }}>Emiva {Constants.expoConfig?.version ?? ''}</Text>
       </Pressable>
       <RatingDialog
         visible={rating}

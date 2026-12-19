@@ -1,4 +1,4 @@
-// Repayly brand assets, rendered from SVG with resvg (devDependency @resvg/resvg-js).
+// Emiva brand assets, rendered from SVG with resvg (devDependency @resvg/resvg-js).
 //
 // Mark: a "payoff staircase" — three descending bars (a loan balance going down) and a mint check
 // rising out of the last one (paid off). Brand blue matches the app's primary colour.
@@ -64,7 +64,7 @@ const featureGraphic = svg(1024, 500, `
   <rect width="1024" height="500" fill="url(#bg)"/>
   <rect width="1024" height="500" fill="url(#glow)"/>
   <g transform="translate(36 -6) scale(0.5)">${mark()}</g>
-  <text x="560" y="236" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800" font-size="104" fill="#FFFFFF" letter-spacing="-2">Repayly</text>
+  <text x="560" y="236" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800" font-size="104" fill="#FFFFFF" letter-spacing="-2">Emiva</text>
   <text x="564" y="304" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="600" font-size="38" fill="#DDE7FF">EMI &amp; loan calculator</text>
   <rect x="564" y="336" width="88" height="10" rx="5" fill="${MINT}"/>`);
 

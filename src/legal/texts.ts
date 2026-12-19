@@ -5,15 +5,15 @@ import type { Language } from '../i18n/index.ts';
  * docs/legal/ (used as the Google Play privacy-policy URL). Keep both in sync when data practices
  * change. The translations should be reviewed by a fluent speaker before wide release.
  */
-export const LEGAL_EFFECTIVE_DATE = '2026-11-11';
+export const LEGAL_EFFECTIVE_DATE = '2026-12-19';
 
 type Doc = { privacy: string; terms: string };
 
 const en: Doc = {
-  privacy: `Repayly Privacy Policy
-Effective date: 11 November 2026
+  privacy: `Emiva Privacy Policy
+Effective date: 19 December 2026
 
-Repayly ("the app") is a loan and EMI calculator. This policy explains what information the app handles.
+Emiva ("the app") is a loan and EMI calculator. This policy explains what information the app handles.
 
 1. Information that stays on your device
 • The amounts, rates, terms and dates you enter, your results and your calculation history.
@@ -42,17 +42,17 @@ Google Analytics keeps user-level data for the period set in the Firebase projec
 The app is not directed to children under 13 and does not knowingly collect information from them.
 
 7. Your choices
-Uninstalling the app stops all collection. You can turn notifications off at any time. To ask a question or request deletion of data linked to your app-instance identifier, contact us at the developer email shown on Repayly's Google Play page.
+Uninstalling the app stops all collection. You can turn notifications off at any time. To ask a question or request deletion of data linked to your app-instance identifier, contact us at the developer email shown on Emiva's Google Play page.
 
 8. Changes
 This policy may be updated. The current version is always available in the app (Settings → Privacy Policy).
 
 9. Contact
-Use the developer contact email shown on Repayly's Google Play page.`,
-  terms: `Repayly Terms of Use
-Effective date: 11 November 2026
+Use the developer contact email shown on Emiva's Google Play page.`,
+  terms: `Emiva Terms of Use
+Effective date: 19 December 2026
 
-1. Estimates only. Repayly is a calculator. Its results are estimates for planning. They are not financial, legal or tax advice, and they are not an offer, quote or approval of credit. Repayly does not lend money or arrange loans.
+1. Estimates only. Emiva is a calculator. Its results are estimates for planning. They are not financial, legal or tax advice, and they are not an offer, quote or approval of credit. Emiva does not lend money or arrange loans.
 
 2. Check with your lender. Real payments can differ because of fees, insurance, rounding, payment dates and the lender's own method. Confirm figures with your lender before you decide.
 
@@ -66,14 +66,14 @@ Effective date: 11 November 2026
 
 7. These terms may be updated. Continuing to use the app means you accept the updated terms.
 
-8. Contact: the developer email shown on Repayly's Google Play page.`,
+8. Contact: the developer email shown on Emiva's Google Play page.`,
 };
 
 const es: Doc = {
-  privacy: `Política de privacidad de Repayly
-Fecha de entrada en vigor: 11 de noviembre de 2026
+  privacy: `Política de privacidad de Emiva
+Fecha de entrada en vigor: 19 de diciembre de 2026
 
-Repayly ("la app") es una calculadora de préstamos y cuotas (EMI). Esta política explica qué información trata la app.
+Emiva ("la app") es una calculadora de préstamos y cuotas (EMI). Esta política explica qué información trata la app.
 
 1. Información que se queda en tu dispositivo
 • Los importes, tipos, plazos y fechas que introduces, tus resultados y tu historial de cálculos.
@@ -102,17 +102,17 @@ Google Analytics conserva los datos a nivel de usuario durante el periodo config
 La app no está dirigida a menores de 13 años y no recopila conscientemente información de ellos.
 
 7. Tus opciones
-Desinstalar la app detiene toda la recopilación. Puedes desactivar las notificaciones en cualquier momento. Para hacer una consulta o pedir la eliminación de los datos vinculados a tu identificador de instancia de la app, escríbenos al correo del desarrollador que aparece en la página de Repayly en Google Play.
+Desinstalar la app detiene toda la recopilación. Puedes desactivar las notificaciones en cualquier momento. Para hacer una consulta o pedir la eliminación de los datos vinculados a tu identificador de instancia de la app, escríbenos al correo del desarrollador que aparece en la página de Emiva en Google Play.
 
 8. Cambios
 Esta política puede actualizarse. La versión vigente está siempre disponible en la app (Ajustes → Política de privacidad).
 
 9. Contacto
-Usa el correo de contacto del desarrollador que aparece en la página de Repayly en Google Play.`,
-  terms: `Condiciones de uso de Repayly
-Fecha de entrada en vigor: 11 de noviembre de 2026
+Usa el correo de contacto del desarrollador que aparece en la página de Emiva en Google Play.`,
+  terms: `Condiciones de uso de Emiva
+Fecha de entrada en vigor: 19 de diciembre de 2026
 
-1. Solo estimaciones. Repayly es una calculadora. Sus resultados son estimaciones para planificar. No son asesoramiento financiero, legal ni fiscal, ni una oferta, cotización o aprobación de crédito. Repayly no presta dinero ni gestiona préstamos.
+1. Solo estimaciones. Emiva es una calculadora. Sus resultados son estimaciones para planificar. No son asesoramiento financiero, legal ni fiscal, ni una oferta, cotización o aprobación de crédito. Emiva no presta dinero ni gestiona préstamos.
 
 2. Consulta a tu prestamista. Los pagos reales pueden variar por comisiones, seguros, redondeos, fechas de pago y el método del prestamista. Confirma las cifras con tu prestamista antes de decidir.
 
@@ -126,14 +126,14 @@ Fecha de entrada en vigor: 11 de noviembre de 2026
 
 7. Estas condiciones pueden actualizarse. Seguir usando la app implica aceptar las condiciones actualizadas.
 
-8. Contacto: el correo del desarrollador que aparece en la página de Repayly en Google Play.`,
+8. Contacto: el correo del desarrollador que aparece en la página de Emiva en Google Play.`,
 };
 
 const zh: Doc = {
-  privacy: `Repayly 隐私政策
-生效日期：2026年11月11日
+  privacy: `Emiva 隐私政策
+生效日期：2026年12月19日
 
-Repayly（以下简称“本应用”）是一款贷款和月供（EMI）计算器。本政策说明本应用会处理哪些信息。
+Emiva（以下简称“本应用”）是一款贷款和月供（EMI）计算器。本政策说明本应用会处理哪些信息。
 
 1. 只保存在你设备上的信息
 • 你输入的金额、利率、期限和日期，计算结果及计算历史。
@@ -162,17 +162,17 @@ Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月
 本应用不面向 13 岁以下儿童，也不会有意收集他们的信息。
 
 7. 你的选择
-卸载应用即可停止所有收集。你可以随时关闭通知。如需咨询或要求删除与你的应用实例标识符相关的数据，请通过 Repayly 在 Google Play 页面上显示的开发者邮箱联系我们。
+卸载应用即可停止所有收集。你可以随时关闭通知。如需咨询或要求删除与你的应用实例标识符相关的数据，请通过 Emiva 在 Google Play 页面上显示的开发者邮箱联系我们。
 
 8. 变更
 本政策可能会更新。最新版本始终可在应用内查看（设置 → 隐私政策）。
 
 9. 联系方式
-请使用 Repayly 在 Google Play 页面上显示的开发者联系邮箱。`,
-  terms: `Repayly 使用条款
-生效日期：2026年11月11日
+请使用 Emiva 在 Google Play 页面上显示的开发者联系邮箱。`,
+  terms: `Emiva 使用条款
+生效日期：2026年12月19日
 
-1. 仅供估算。Repayly 是一款计算器，其结果仅为用于规划的估算，不构成财务、法律或税务建议，也不是任何信贷的要约、报价或批准。Repayly 不放贷，也不撮合贷款。
+1. 仅供估算。Emiva 是一款计算器，其结果仅为用于规划的估算，不构成财务、法律或税务建议，也不是任何信贷的要约、报价或批准。Emiva 不放贷，也不撮合贷款。
 
 2. 请与贷款机构确认。实际还款可能因手续费、保险、取整、还款日期和贷款机构的计算方法而不同。做决定前请与贷款机构确认金额。
 
@@ -186,14 +186,14 @@ Google Analytics 按 Firebase 项目中的设置保留用户级数据（2 个月
 
 7. 本条款可能会更新。继续使用本应用即表示你接受更新后的条款。
 
-8. 联系方式：Repayly 在 Google Play 页面上显示的开发者邮箱。`,
+8. 联系方式：Emiva 在 Google Play 页面上显示的开发者邮箱。`,
 };
 
 const ja: Doc = {
-  privacy: `Repayly プライバシーポリシー
-施行日：2026年11月11日
+  privacy: `Emiva プライバシーポリシー
+施行日：2026年12月19日
 
-Repayly（「本アプリ」）はローンと毎月返済額（EMI）の計算アプリです。本ポリシーでは、本アプリが扱う情報について説明します。
+Emiva（「本アプリ」）はローンと毎月返済額（EMI）の計算アプリです。本ポリシーでは、本アプリが扱う情報について説明します。
 
 1. 端末内にのみ保存される情報
 • 入力した金額・金利・期間・日付、計算結果、計算履歴。
@@ -222,17 +222,17 @@ Google Analytics は Firebase プロジェクトの設定期間（2 か月また
 本アプリは 13 歳未満の子どもを対象としておらず、子どもの情報を意図的に収集することはありません。
 
 7. お客様の選択
-アプリをアンインストールするとすべての収集が止まります。通知はいつでもオフにできます。お問い合わせや、アプリインスタンス ID に関連するデータの削除のご依頼は、Google Play の Repayly のページに表示されているデベロッパーのメールアドレスまでご連絡ください。
+アプリをアンインストールするとすべての収集が止まります。通知はいつでもオフにできます。お問い合わせや、アプリインスタンス ID に関連するデータの削除のご依頼は、Google Play の Emiva のページに表示されているデベロッパーのメールアドレスまでご連絡ください。
 
 8. 変更
 本ポリシーは更新されることがあります。最新版はいつでもアプリ内（設定 → プライバシーポリシー）で確認できます。
 
 9. お問い合わせ
-Google Play の Repayly のページに表示されているデベロッパーの連絡先メールアドレスをご利用ください。`,
-  terms: `Repayly 利用規約
-施行日：2026年11月11日
+Google Play の Emiva のページに表示されているデベロッパーの連絡先メールアドレスをご利用ください。`,
+  terms: `Emiva 利用規約
+施行日：2026年12月19日
 
-1. 試算のみ。Repayly は計算アプリです。結果は計画のための試算であり、金融・法律・税務上の助言ではなく、融資の申出・見積り・承認でもありません。Repayly は融資や融資の仲介を行いません。
+1. 試算のみ。Emiva は計算アプリです。結果は計画のための試算であり、金融・法律・税務上の助言ではなく、融資の申出・見積り・承認でもありません。Emiva は融資や融資の仲介を行いません。
 
 2. 金融機関にご確認ください。実際の返済額は、手数料、保険、端数処理、支払日、金融機関の計算方法により異なる場合があります。判断の前に金融機関に金額をご確認ください。
 
@@ -246,14 +246,14 @@ Google Play の Repayly のページに表示されているデベロッパー�
 
 7. 本規約は更新されることがあります。引き続き利用することで、更新後の規約に同意したものとみなされます。
 
-8. お問い合わせ：Google Play の Repayly のページに表示されているデベロッパーのメールアドレス。`,
+8. お問い合わせ：Google Play の Emiva のページに表示されているデベロッパーのメールアドレス。`,
 };
 
 const ko: Doc = {
-  privacy: `Repayly 개인정보처리방침
-시행일: 2026년 11월 11일
+  privacy: `Emiva 개인정보처리방침
+시행일: 2026년 12월 19일
 
-Repayly(이하 "앱")는 대출 및 월 상환액(EMI) 계산기입니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
+Emiva(이하 "앱")는 대출 및 월 상환액(EMI) 계산기입니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
 
 1. 기기에만 저장되는 정보
 • 입력한 금액, 금리, 기간, 날짜와 계산 결과 및 계산 기록.
@@ -282,17 +282,17 @@ Google Analytics는 Firebase 프로젝트에 설정된 기간(2개월 또는 14�
 앱은 13세 미만 아동을 대상으로 하지 않으며 아동의 정보를 알면서 수집하지 않습니다.
 
 7. 사용자의 선택
-앱을 삭제하면 모든 수집이 중단됩니다. 알림은 언제든 끌 수 있습니다. 문의하거나 앱 인스턴스 식별자와 연결된 데이터의 삭제를 요청하려면 Google Play의 Repayly 페이지에 표시된 개발자 이메일로 연락해 주세요.
+앱을 삭제하면 모든 수집이 중단됩니다. 알림은 언제든 끌 수 있습니다. 문의하거나 앱 인스턴스 식별자와 연결된 데이터의 삭제를 요청하려면 Google Play의 Emiva 페이지에 표시된 개발자 이메일로 연락해 주세요.
 
 8. 변경
 이 방침은 업데이트될 수 있습니다. 최신 버전은 언제든 앱(설정 → 개인정보처리방침)에서 볼 수 있습니다.
 
 9. 연락처
-Google Play의 Repayly 페이지에 표시된 개발자 연락처 이메일을 이용해 주세요.`,
-  terms: `Repayly 이용약관
-시행일: 2026년 11월 11일
+Google Play의 Emiva 페이지에 표시된 개발자 연락처 이메일을 이용해 주세요.`,
+  terms: `Emiva 이용약관
+시행일: 2026년 12월 19일
 
-1. 추정치일 뿐입니다. Repayly는 계산기입니다. 결과는 계획을 위한 추정치이며 금융·법률·세무 조언이 아니고, 대출의 제안·견적·승인도 아닙니다. Repayly는 돈을 빌려주거나 대출을 중개하지 않습니다.
+1. 추정치일 뿐입니다. Emiva는 계산기입니다. 결과는 계획을 위한 추정치이며 금융·법률·세무 조언이 아니고, 대출의 제안·견적·승인도 아닙니다. Emiva는 돈을 빌려주거나 대출을 중개하지 않습니다.
 
 2. 대출 기관에 확인하시기 바랍니다. 실제 상환액은 수수료, 보험, 반올림, 납부일, 대출 기관의 계산 방식에 따라 달라질 수 있습니다. 결정하기 전에 대출 기관에 금액을 확인하시기 바랍니다.
 
@@ -306,14 +306,14 @@ Google Play의 Repayly 페이지에 표시된 개발자 연락처 이메일을 �
 
 7. 이 약관은 업데이트될 수 있습니다. 앱을 계속 사용하면 업데이트된 약관에 동의하는 것으로 봅니다.
 
-8. 연락처: Google Play의 Repayly 페이지에 표시된 개발자 이메일.`,
+8. 연락처: Google Play의 Emiva 페이지에 표시된 개발자 이메일.`,
 };
 
 const pt: Doc = {
-  privacy: `Política de Privacidade do Repayly
-Data de vigência: 11 de novembro de 2026
+  privacy: `Política de Privacidade do Emiva
+Data de vigência: 19 de dezembro de 2026
 
-O Repayly ("o app") é uma calculadora de empréstimos e parcelas (EMI). Esta política explica quais informações o app trata.
+O Emiva ("o app") é uma calculadora de empréstimos e parcelas (EMI). Esta política explica quais informações o app trata.
 
 1. Informações que ficam no seu aparelho
 • Os valores, taxas, prazos e datas que você informa, seus resultados e seu histórico de cálculos.
@@ -342,17 +342,17 @@ O Google Analytics mantém os dados no nível do usuário pelo período definido
 O app não é direcionado a menores de 13 anos e não coleta conscientemente informações delas.
 
 7. Suas escolhas
-Desinstalar o app interrompe toda a coleta. Você pode desativar as notificações a qualquer momento. Para tirar dúvidas ou pedir a exclusão dos dados ligados ao seu identificador de instância do app, fale conosco pelo e-mail do desenvolvedor exibido na página do Repayly no Google Play.
+Desinstalar o app interrompe toda a coleta. Você pode desativar as notificações a qualquer momento. Para tirar dúvidas ou pedir a exclusão dos dados ligados ao seu identificador de instância do app, fale conosco pelo e-mail do desenvolvedor exibido na página do Emiva no Google Play.
 
 8. Alterações
 Esta política pode ser atualizada. A versão atual está sempre disponível no app (Configurações → Política de privacidade).
 
 9. Contato
-Use o e-mail de contato do desenvolvedor exibido na página do Repayly no Google Play.`,
-  terms: `Termos de Uso do Repayly
-Data de vigência: 11 de novembro de 2026
+Use o e-mail de contato do desenvolvedor exibido na página do Emiva no Google Play.`,
+  terms: `Termos de Uso do Emiva
+Data de vigência: 19 de dezembro de 2026
 
-1. Apenas estimativas. O Repayly é uma calculadora. Seus resultados são estimativas para planejamento. Não são aconselhamento financeiro, jurídico ou tributário, nem uma oferta, cotação ou aprovação de crédito. O Repayly não empresta dinheiro nem intermedeia empréstimos.
+1. Apenas estimativas. O Emiva é uma calculadora. Seus resultados são estimativas para planejamento. Não são aconselhamento financeiro, jurídico ou tributário, nem uma oferta, cotação ou aprovação de crédito. O Emiva não empresta dinheiro nem intermedeia empréstimos.
 
 2. Confirme com o credor. Os pagamentos reais podem variar devido a tarifas, seguros, arredondamentos, datas de pagamento e pelo método do credor. Confirme os valores com o credor antes de decidir.
 
@@ -366,7 +366,7 @@ Data de vigência: 11 de novembro de 2026
 
 7. Estes termos podem ser atualizados. Continuar usando o app significa aceitar os termos atualizados.
 
-8. Contato: o e-mail do desenvolvedor exibido na página do Repayly no Google Play.`,
+8. Contato: o e-mail do desenvolvedor exibido na página do Emiva no Google Play.`,
 };
 
 export const LEGAL: Record<Language, Doc> = { en, es, 'zh-Hans': zh, ja, ko, 'pt-BR': pt };

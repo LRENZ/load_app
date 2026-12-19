@@ -1,5 +1,5 @@
 export const en = {
-  app_name: 'Repayly',
+  app_name: 'Emiva',
   cancel: 'Cancel',
   confirm: 'Confirm',
   ok: 'OK',
@@ -19,7 +19,7 @@ export const en = {
   tab_tools: 'Tools',
   tab_settings: 'Settings',
 
-  home_title: 'Repayly',
+  home_title: 'Emiva',
   home_subtitle: 'Calculate. Plan. Repay.',
   loan_personal: 'Personal Loan',
   loan_business: 'Business Loan',
@@ -195,7 +195,7 @@ export const en = {
   rate_msg_after: ' to help us keep improving!',
   rate_star_cd: 'Rate {n} out of 5 stars',
   rate_thanks_store: 'Thanks for your {n}-star rating! Opening Google Play so you can share it.',
-  rate_thanks_local: 'Thanks for your feedback! We will use it to make Repayly better.',
+  rate_thanks_local: 'Thanks for your feedback! We will use it to make Emiva better.',
 
   legal_loading: 'Loading…',
   legal_error: 'Could not load this page.',

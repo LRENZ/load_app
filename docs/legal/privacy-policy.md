@@ -1,8 +1,8 @@
-# Repayly Privacy Policy
+# Emiva Privacy Policy
 
-Effective date: 11 November 2026
+Effective date: 19 December 2026
 
-Repayly ("the app") is a loan and EMI calculator. This policy explains what information the app handles.
+Emiva ("the app") is a loan and EMI calculator. This policy explains what information the app handles.
 
 ## 1. Information that stays on your device
 - The amounts, rates, terms and dates you enter, your results and your calculation history.
@@ -33,13 +33,13 @@ Google Analytics keeps user-level data for the period set in the Firebase projec
 The app is not directed to children under 13 and does not knowingly collect information from them.
 
 ## 7. Your choices
-Uninstalling the app stops all collection. You can turn notifications off at any time. To ask a question or request deletion of data linked to your app-instance identifier, contact us at the developer email shown on Repayly's Google Play page.
+Uninstalling the app stops all collection. You can turn notifications off at any time. To ask a question or request deletion of data linked to your app-instance identifier, contact us at the developer email shown on Emiva's Google Play page.
 
 ## 8. Changes
 This policy may be updated. The current version is always available in the app (Settings → Privacy Policy).
 
 ## 9. Contact
-Use the developer contact email shown on Repayly's Google Play page.
+Use the developer contact email shown on Emiva's Google Play page.
 
 ---
 *Generated from `src/legal/texts.ts` (the text shown in the app). Translations: es, zh-Hans, ja, ko, pt-BR in the same file.*

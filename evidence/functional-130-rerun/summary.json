@@ -1,0 +1,178 @@
+{
+  "startedAt": "2026-12-19T13:38:13.790Z",
+  "ms": 975447,
+  "results": [
+    {
+      "id": "INST01",
+      "title": "fresh install: intro pages, Next/Start, persistent completion",
+      "status": "pass",
+      "ms": 26770
+    },
+    {
+      "id": "NOT01",
+      "title": "first-run notification prompt → Not now",
+      "status": "pass",
+      "ms": 7879
+    },
+    {
+      "id": "C01",
+      "title": "personal 10000 @ 6% 12 months → 860.66 / 10327.92 / 327.92",
+      "status": "pass",
+      "ms": 46951
+    },
+    {
+      "id": "NAV01",
+      "title": "Back from result keeps form input; Back again → home with saved entry",
+      "status": "pass",
+      "ms": 11919
+    },
+    {
+      "id": "C02",
+      "title": "zero rate + month-end via text date 01/31/2026",
+      "status": "fail",
+      "ms": 16149,
+      "error": "timeout waiting for {\"id\":\"input-amount\"}",
+      "shot": "evidence\\functional-130-rerun\\screens\\FAIL-C02.png"
+    },
+    {
+      "id": "C05",
+      "title": "1000 @ 12% 1 month from 2026-01-31 → 1010.00, 2026-02-28",
+      "status": "fail",
+      "ms": 15720,
+      "error": "timeout waiting for {\"id\":\"input-amount\"}",
+      "shot": "evidence\\functional-130-rerun\\screens\\FAIL-C05.png"
+    },
+    {
+      "id": "C03",
+      "title": "monthly payment too small (1 @ 0% 360 months)",
+      "status": "pass",
+      "ms": 39281
+    },
+    {
+      "id": "C04",
+      "title": "rounded total below principal (0.17 @ 0.0001% 12 months)",
+      "status": "pass",
+      "ms": 27759
+    },
+    {
+      "id": "DATE01",
+      "title": "date picker: calendar, month arrows, year list, invalid text, Cancel keeps date",
+      "status": "pass",
+      "ms": 52943
+    },
+    {
+      "id": "CUR01",
+      "title": "currency picker: Cancel does not commit, Confirm commits",
+      "status": "pass",
+      "ms": 64908
+    },
+    {
+      "id": "C07",
+      "title": "business 12347.89 @ 7.125% 17 months → 765.77",
+      "status": "pass",
+      "ms": 49893
+    },
+    {
+      "id": "EDIT01",
+      "title": "Start new calculation clears the form",
+      "status": "pass",
+      "ms": 9211
+    },
+    {
+      "id": "C06",
+      "title": "auto 25000 @ 5% 5 years → 471.78",
+      "status": "pass",
+      "ms": 57643
+    },
+    {
+      "id": "C08",
+      "title": "mortgage 500000 / 100000 (20%) 6% 30y + costs → 3298.20",
+      "status": "pass",
+      "ms": 123796
+    },
+    {
+      "id": "HIST01",
+      "title": "history after process restart: all records, newest first, opening a record",
+      "status": "pass",
+      "ms": 22873
+    },
+    {
+      "id": "LANG-SYS",
+      "title": "Use device language: follows a live device-language change, a restart, and the Android per-app language",
+      "status": "pass",
+      "ms": 34960
+    },
+    {
+      "id": "KEY01",
+      "title": "keyboard Next moves amount → rate → term, Done calculates",
+      "status": "pass",
+      "ms": 26430
+    },
+    {
+      "id": "RES01",
+      "title": "result summary: monthly, principal / interest split, Share opens the Android share sheet",
+      "status": "pass",
+      "ms": 21403
+    },
+    {
+      "id": "VAL02",
+      "title": "validation message stays under the field and clears when the field is edited",
+      "status": "pass",
+      "ms": 39322
+    },
+    {
+      "id": "ATTR01",
+      "title": "traffic source read from the Play install referrer after start-up and stored (sideload = natural)",
+      "status": "pass",
+      "ms": 29598
+    },
+    {
+      "id": "LAYOUT360",
+      "title": "360 dp width: home, form and result remain usable",
+      "status": "pass",
+      "ms": 57342
+    },
+    {
+      "id": "CFG01",
+      "title": "display size and font size changed while open: no restart, navigation still works",
+      "status": "pass",
+      "ms": 32886
+    },
+    {
+      "id": "FB01",
+      "title": "Firebase initialised from google-services.json: app id, project, collection on, instance id",
+      "status": "pass",
+      "ms": 30804
+    },
+    {
+      "id": "FB02",
+      "title": "Remote Config fetch succeeds; ad policy stays on the NoOp placeholder",
+      "status": "pass",
+      "ms": 12878
+    },
+    {
+      "id": "FB03",
+      "title": "FCM registration token obtained",
+      "status": "pass",
+      "ms": 14717
+    },
+    {
+      "id": "FB04",
+      "title": "Analytics: product events and screen views reach the Firebase SDK; NoOp ad events do not",
+      "status": "pass",
+      "ms": 49241
+    },
+    {
+      "id": "FB05",
+      "title": "Crashlytics: labelled test non-fatal recorded, sent on next start, HTTP 200 from crashlyticsreports",
+      "status": "pass",
+      "ms": 46298
+    },
+    {
+      "id": "BACK01",
+      "title": "Android Back on Home leaves the app (no exit ad in NoOp)",
+      "status": "pass",
+      "ms": 5852
+    }
+  ]
+}

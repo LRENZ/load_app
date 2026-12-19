@@ -41,7 +41,7 @@ function applyReleaseSigning(contents) {
             if (${PROPS}.exists()) {
                 signingConfig signingConfigs.release
             } else {
-                logger.warn('Repayly: credentials/keystore.properties not found, release build is DEBUG-signed (not for Google Play)')
+                logger.warn('Emiva: credentials/keystore.properties not found, release build is DEBUG-signed (not for Google Play)')
                 signingConfig signingConfigs.debug
             }
             // ${END.slice(3)}`,

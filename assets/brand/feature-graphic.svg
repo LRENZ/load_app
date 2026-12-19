@@ -21,6 +21,6 @@
     <rect x="558" y="628" width="112" height="148" rx="34" fill="#FFFFFF" fill-opacity="0.84"/>
     <path d="M582 470 L654 542 L790 326" fill="none" stroke="#2EE6B0" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/>
   </g></g>
-  <text x="560" y="236" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800" font-size="104" fill="#FFFFFF" letter-spacing="-2">Repayly</text>
+  <text x="560" y="236" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800" font-size="104" fill="#FFFFFF" letter-spacing="-2">Emiva</text>
   <text x="564" y="304" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="600" font-size="38" fill="#DDE7FF">EMI &amp; loan calculator</text>
   <rect x="564" y="336" width="88" height="10" rx="5" fill="#2EE6B0"/></svg>

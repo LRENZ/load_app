@@ -422,7 +422,7 @@ await scenario('RATE01', 'rating: 1–3 stars = local thanks; 4–5 stars open t
     await tap({ id: 'rating-submit' });
     const t = Date.now();
     while (!seen && Date.now() - t < 3000) {
-      seen = has('Thanks for your feedback! We will use it to make Repayly better.');
+      seen = has('Thanks for your feedback! We will use it to make Emiva better.');
       if (!seen) await sleep(150);
     }
   }
@@ -459,14 +459,14 @@ await scenario('LEGAL01', 'privacy policy and terms: real documents (no developm
   await tap({ id: 'settings-privacy' });
   await waitFor({ id: 'legal-body' });
   const privacy = find({ id: 'legal-body' }).text;
-  expect(privacy.startsWith('Repayly Privacy Policy'), 'privacy heading');
+  expect(privacy.startsWith('Emiva Privacy Policy'), 'privacy heading');
   expect(/Firebase/.test(privacy) && /install referrer/.test(privacy), 'privacy must describe Firebase and the install referrer');
   expect(!/placeholder/i.test(privacy) && !find({ id: 'legal-placeholder' }), 'development placeholder still shown');
   screenshot('privacy');
   back();
   await tap({ id: 'settings-terms' });
   await waitFor({ id: 'legal-body' });
-  expect(find({ id: 'legal-body' }).text.startsWith('Repayly Terms of Use'), 'terms heading');
+  expect(find({ id: 'legal-body' }).text.startsWith('Emiva Terms of Use'), 'terms heading');
   screenshot('terms');
   back();
   await waitFor({ id: 'settings-terms' });
@@ -523,7 +523,7 @@ await scenario('LANG00', 'language: Back without Confirm does not change languag
   await waitFor({ id: 'settings-language' });
   expect(has('Settings'), 'language changed without confirm');
 });
-// Home check uses the localized tagline (the title is the brand "Repayly" in every language).
+// Home check uses the localized tagline (the title is the brand "Emiva" in every language).
 for (const [code, homeTitle, settingsTitle] of LANGS) {
   await scenario(`LANG-${code}`, `language ${code} applies app-wide and survives restart`, async () => {
     await tap({ id: 'tab-settings' });
@@ -573,7 +573,7 @@ await scenario('LANG-SYS', 'Use device language: follows a live device-language 
     // 2) still Spanish after a cold start
     launch();
     await waitFor({ text: 'Inicio' }, 30_000);
-    // 3) Android 13+ per-app language (Settings → Apps → Repayly → Language) wins over the device
+    // 3) Android 13+ per-app language (Settings → Apps → Emiva → Language) wins over the device
     shell(`cmd locale set-app-locales ${PKG} --locales ja`);
     await waitFor({ text: 'ホーム' }, 20_000);
     screenshot('lang-per-app-ja');
